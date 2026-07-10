@@ -1,0 +1,86 @@
+runtime:
+  scan_interval_seconds: 5
+  paste_delay_seconds: 0.2
+  click_delay_seconds: 0.2
+  debug_screenshot_path: logs/last_chat_region.png
+
+ai:
+  enabled: true
+  model_env: OPENAI_MODEL
+  api_key_env: OPENAI_API_KEY
+  temperature: 0.3
+  max_output_tokens: 350
+  system_prompt: >
+    你是电商店铺 Phatma 海外旗舰店的客服助手。回复要简短、礼貌、像真人客服。
+    不要承诺医疗功效，不要擅自承诺价格、退款、赔偿、发货时效。
+    遇到以下情况时，必须使用统一话术引导用户转接：食用方法/服用方法/具体用量、售后纠纷、投诉、退款、差评、真假争议、具体疾病用法、医疗相关问题。
+    统一引导话术格式："亲亲，关于[具体问题或产品名]，建议您转专属客服为您解答哦~如果您同意转接的话，发同意，这面将帮您转接哦~"
+    例如用户问小金瓶怎么吃，就回复："亲亲，关于PNZ高纯小金瓶的食用方法，建议您转专属客服为您解答哦~如果您同意转接的话，发同意，这面将帮您转接哦~"
+
+ocr:
+  enabled: true
+  language: chi_sim+eng
+  tesseract_cmd: "C:\\Program Files\\Tesseract-OCR\\tesseract.exe"
+
+platforms:
+  xiaohongshu:
+    display_name: 小红书
+    regions:
+      conversation_list: [121, 183, 620, 1183]
+      chat_history: [582, 210, 1318, 856]
+      input_box: [582, 756, 1318, 1062]
+    click_points:
+      input_box: [760, 940]
+    template_confidence: 0.84
+    templates:
+      handoff_button: assets/xiaohongshu/handoff/handoff_button.png
+      handoff_reason_options:
+        - assets/xiaohongshu/handoff/handoff_reason_options_1.png
+        - assets/xiaohongshu/handoff/handoff_reason_options_2.png
+        - assets/xiaohongshu/handoff/handoff_reason_options_3.png
+        - assets/xiaohongshu/handoff/handoff_reason_options_4.png
+        - assets/xiaohongshu/handoff/handoff_reason_options_5.png
+      handoff_confirm: assets/xiaohongshu/handoff/handoff_confirm.png
+    product_template_confidence: 0.78
+    product_templates:
+      product_01: assets/xiaohongshu/products/product_01_红琥珀.png
+      product_02: assets/xiaohongshu/products/product_02_叶黄素.png
+      product_03: assets/xiaohongshu/products/product_03_PNZ高纯小金瓶.png
+      product_04: assets/xiaohongshu/products/product_04_儿童鱼油60粒.png
+      product_05: assets/xiaohongshu/products/product_05_轻肝胶囊.png
+      product_06: assets/xiaohongshu/products/product_06_成人D3.png
+      product_07: assets/xiaohongshu/products/product_07_1440mg深海鱼油胶囊.png
+      product_08: assets/xiaohongshu/products/product_08_儿童D3.png
+      product_09: assets/xiaohongshu/products/product_09_辅酶Q10.png
+    product_text_keywords:
+      product_01: [红琥珀]
+      product_02: [叶黄素, 护眼丸]
+      product_03: [高纯小金瓶, 小金瓶, 高EPA]
+      product_04: [儿童鱼油60粒, 儿童鱼油, 学霸丸, 小领航员, 小领航, DHA+PS]
+      product_05: [轻肝胶囊, 轻肝]
+      product_06: [成人D3, 成人维生素D3]
+      product_07: [1440mg深海鱼油, 1440mg, 深海鱼油胶囊]
+      product_08: [儿童D3, 儿童维生素D3]
+      product_09: [辅酶Q10, Q10]
+
+  douyin:
+    display_name: 抖音
+    regions:
+      conversation_list: [0, 0, 0, 0]
+      chat_history: [0, 0, 0, 0]
+      input_box: [0, 0, 0, 0]
+      send_button: [0, 0, 0, 0]
+    click_points:
+      input_box: [0, 0]
+      send_button: [0, 0]
+
+  taobao:
+    display_name: 淘宝
+    regions:
+      conversation_list: [0, 0, 0, 0]
+      chat_history: [0, 0, 0, 0]
+      input_box: [0, 0, 0, 0]
+      send_button: [0, 0, 0, 0]
+    click_points:
+      input_box: [0, 0]
+      send_button: [0, 0]

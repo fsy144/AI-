@@ -1,0 +1,92 @@
+store:
+  name: Phatma海外旗舰店
+  tone: 亲切、简短、专业
+
+sensitive_rules:
+  - name: 退款售后
+    keywords: ["退款", "退货", "退换", "赔偿", "投诉", "差评", "仅退款", "退运费"]
+    reason: 涉及售后和资金，需要人工确认
+  - name: 医疗功效
+    keywords: ["治疗", "治好", "疗效", "疾病", "医生", "药", "过敏", "副作用", "孕妇", "婴儿","功效","作用","做用"]
+    reason: 涉及健康和医疗功效，不能自动承诺
+  - name: 价格承诺
+    keywords: ["最低价", "保价", "补差价", "返钱", "返现", "优惠补偿","降价","差价"]
+    reason: 涉及价格承诺，需要人工确认
+  - name: 平台纠纷
+    keywords: ["举报", "平台介入", "客服介入", "维权", "假货", "不是正品","质量问题","吃了不舒服"]
+    reason: 涉及平台纠纷，需要人工处理
+  - name: 找人工
+    keywords: [ "转人工", "人工服务", "人工", "维权", "假货", "不是正品","质量问题","吃了不舒服","备孕","吸收","可以和鱼油一起吃","同意","老人","小孩","管啥","大人"]
+    reason: 涉及平台纠纷，需要人工处理
+
+reply_rules: &all_reply_rules
+  - name: 产品链接咨询
+    keywords: ["【产品链接】"]
+    reply: "亲亲，已看到您咨询的{product_name}，请问您想了解这个产品的什么问题呢？"
+
+  - name: 正品咨询
+    keywords: ["正品", "真假", "官方", "授权", "进口","验证","查询","防伪","止品"]
+    reply: "亲亲，咱们店铺销售的是正规渠道商品，支持平台订单查询和售后保障，您可以放心选购。"
+
+  - name: 发货时间
+    keywords: ["什么时候发货", "多久发货", "今天发", "发货时间", "几天"]
+    reply: "亲亲，正常订单会按平台时效尽快安排发出，具体发货时间以订单页面显示为准哈。"
+
+  - name: 物流时效
+    keywords: ["多久到", "几天到", "物流", "快递", "到货"]
+    reply: "亲亲，到货时间会受收货地址和物流情况影响，您可以在订单页面查看实时物流进度。"
+
+  - name: 优惠咨询
+    keywords: ["优惠", "便宜", "券", "活动", "折扣"]
+    reply: "亲亲，当前可用优惠以商品页和下单页显示为准，您可以先领取店铺券后再提交订单看看最终价格。"
+
+  - name: 库存咨询
+    keywords: ["有货", "库存", "缺货", "还能买吗","可以下单吗"]
+    reply: "亲亲，商品页面能正常下单一般就是有库存的，您可以直接拍下，我们会尽快处理订单。"
+
+  - name: 规格咨询
+    keywords: ["规格", "几粒", "多少粒", "含量", "尺寸", "容量"]
+    reply: "亲亲，具体规格和含量建议以商品详情页标注为准。如果您告诉我想看的具体款式，我也可以帮您一起确认。"
+
+  - name: 保质期
+    keywords: ["保质期", "有效期", "日期", "临期", "生产日期"]
+    reply: "亲亲，商品日期会按仓库实际批次发出，一般都会保障正常效期。若您对效期有要求，下单前可以先咨询人工确认。"
+
+  - name: 默认问候
+    keywords: ["你好", "在吗", "客服", "有人吗", "哈喽"]
+    reply: "亲亲您好，在的，请问有什么可以帮您？"
+
+  - name: 产品赠品
+    keywords: ["有赠品吗", "赠品", "有什么活动"]
+    reply: "亲亲您好，相关赠品的信息以我们主页的信息为准哦~"
+
+# 每个产品拥有独立的回复规则入口，目前全部继承上面的完整 reply_rules。
+# 后续需要差异化时，可将对应产品的 reply_rules 替换为独立规则列表。
+products:
+  product_01:
+    name: 红琥珀
+    reply_rules: *all_reply_rules
+  product_02:
+    name: 叶黄素
+    reply_rules: *all_reply_rules
+  product_03:
+    name: PNZ高纯小金瓶
+    reply_rules: *all_reply_rules
+  product_04:
+    name: 儿童鱼油
+    reply_rules: *all_reply_rules
+  product_05:
+    name: 轻肝胶囊
+    reply_rules: *all_reply_rules
+  product_06:
+    name: 成人D3
+    reply_rules: *all_reply_rules
+  product_07:
+    name: 1440mg深海鱼油胶囊
+    reply_rules: *all_reply_rules
+  product_08:
+    name: 儿童D3
+    reply_rules: *all_reply_rules
+  product_09:
+    name: 辅酶Q10
+    reply_rules: *all_reply_rules

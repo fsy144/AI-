@@ -1,0 +1,8 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+logs/*.jsonl
+logs/*.png
+training_data/

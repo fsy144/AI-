@@ -1,0 +1,147 @@
+# 产品基础知识库
+#
+# 常用字段说明：
+# name: 产品名称
+# aliases: 客户可能说的别名，用于你后续扩展识别
+# specs.count: 一盒/一瓶多少粒、多少毫升等
+# specs.content: 每粒/每份含量、核心成分、型号等
+# usage.general: 怎么吃、一天几粒、能吃多久等基础说明
+# suitable: 适合人群
+# gifts.default: 赠品/活动说明
+# shelf_life.default: 保质期/效期说明
+
+products:
+  product_01:
+    name: 红琥珀
+    aliases: [红琥珀]
+    specs:
+      count: "60粒/盒"
+      content: "红琥珀98%高纯度Omega-3，每2粒含有1010mg EPA，科学复配虾青素3.6mg、维生素K2  120μg，维生素D3  25μg"
+      model: "红琥珀EPA鱼油"
+    usage:
+      general: "日常保健一天1粒,血管问题一天2粒，随餐服用"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
+
+  product_02:
+    name: 叶黄素
+    aliases: [叶黄素, 护眼丸]
+    specs:
+      count: "30粒/盒"
+      content: "每粒含有叶黄素酯12mg+玉米黄质2.4mg：5:1黄金配比，科学剂量易吸收"
+      model: "叶黄素护眼丸"
+    usage:
+      general: "适用12岁以上。每天1粒，随餐服用"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
+
+  product_03:
+    name: PNZ高纯小金瓶
+    aliases: [PNZ高纯小金瓶, 小金瓶, 高EPA]
+    specs:
+      count: "60粒/瓶"
+      content: "小金瓶每粒含有1440mg Omega-3，其中EPA 1060mg，DHA 210mg，DPA 40mg，其他Omega-3 130mg,鱼油纯度高达96%。"
+      model: "高EPA小金瓶鱼油"
+    usage:
+      general: "日常保健一天1粒,指标问题一天2粒，随餐服用"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
+
+  product_04:
+    name: 儿童鱼油60粒
+    aliases: [儿童鱼油60粒, 儿童鱼油, 学霸丸, 小领航员, 小领航, DHA+PS]
+    specs:
+      count: "60粒/盒"
+      content: "儿童鱼油含有95%高纯度omega-3，每两粒含有DHA560mg，EPA90mg，DPA20mg及其他omega-3 30mg。添加产品专利Sharp-PS磷脂酰丝氨酸40mg。并且添加专利Lutemax2020叶黄素30mg。"
+      model: "PNZ儿童鱼油60粒"
+    usage:
+      general: "学霸丸每天1-2粒，随餐,6-11岁每天1-2粒都可以，11-16岁，建议一天2粒，也可以根据自身情况调整服用数量"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
+
+  product_05:
+    name: 轻肝胶囊
+    aliases: [轻肝胶囊, 轻肝]
+    specs:
+      count: "60粒/盒"
+      content: "每份2粒含有Siliphos水飞蓟提取物180mg，L-型谷胱甘肽100mg，95%姜黄提取物100mg，NatCholine®PC 35(磷脂酰胆碱)80mg，AquaCelle®70mg"
+      model: "PNZ轻肝胶囊"
+    usage:
+      general: "护肝片服用：每天2粒随餐服用"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
+
+  product_06:
+    name: 成人D3
+    aliases: [成人D3, 成人维生素D3]
+    specs:
+      count: "每瓶300滴(12ml)"
+      content: "维生素D3(胆钙化醇)、维生素K2、MCT油"
+      model: " PNZ 纳米水溶K2 D3滴剂"
+    usage:
+      general: "使用前摇匀，一天2滴，滴在饮品中服用"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
+
+  product_07:
+    name: 1440mg深海鱼油胶囊
+    aliases: [1440mg深海鱼油胶囊, 1440mg深海鱼油, 深海鱼油胶囊]
+    specs:
+      count: "30粒/盒"
+      content: "1440鱼油每粒含有1440mg Omega-3，其中EPA 730mg，DHA 585mg，其他成分包含DPA 125mg，鱼油纯度高达96%。"
+      model: "1440mg Omega3深海鱼油胶囊"
+    usage:
+      general: "一天1粒，随餐服用"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
+
+  product_08:
+    name: 儿童D3
+    aliases: [儿童D3, 儿童维生素D3]
+    specs:
+      count: "每瓶300滴(12ml)"
+      content: "维生素D3(胆钙化醇)、MCT油"
+      model: "水溶维生素D3滴剂"
+    usage:
+      general: "使用前摇匀，一天2滴，滴在饮品或者辅食中服用"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
+
+  product_09:
+    name: 辅酶Q10
+    aliases: [辅酶Q10, Q10, 还原型辅酶Q10]
+    specs:
+      count: "30粒/盒"
+      content: "每份2粒含有还原型辅酶Q10 300mg，NatCholinePC-35 90mg，PQQ 20mg，维生素B6 20mg"
+      model: "水乳双溶还原型辅酶Q10"
+    usage:
+      general: "日常保健一天1粒，养护心脏或备孕一天2粒，随餐服用，不需要分开食用"
+    suitable: "以商品详情页标注适用人群为准"
+    gifts:
+      default: "赠品以商品页和下单页显示为准哦~"
+    shelf_life:
+      default: "具体效期以实际发货批次为准"
